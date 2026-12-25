@@ -1,0 +1,34 @@
+{
+  "stocks": 503,
+  "test_from": "2017-01-03",
+  "test_to": "2018-01-09",
+  "model": {
+    "rows": 128368,
+    "accuracy": 0.74815374548174,
+    "precision": 0.7496374069870098,
+    "recall": 0.7429959843122549,
+    "auc": 0.8289446497775913
+  },
+  "simple_rule": {
+    "rows": 128368,
+    "accuracy": 0.6872974573102331,
+    "precision": 0.686024389483205,
+    "recall": 0.6873857404021938
+  },
+  "always_guess_common_answer": 0.5014411691387262,
+  "hidden_companies": {
+    "rows": 31443,
+    "accuracy": 0.7677066437680883,
+    "precision": 0.7869624488784236,
+    "recall": 0.7666304479053483
+  },
+  "when_sure": {
+    "share_of_predictions": 0.648253458805933,
+    "rows": 83215,
+    "accuracy": 0.8364237216847924,
+    "precision": 0.8587902576980276,
+    "recall": 0.8183296550121966
+  },
+  "worst_month": 0.6984074319840743,
+  "best_month": 0.7801641348000699
+}
