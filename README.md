@@ -1,5 +1,7 @@
 # Stock Price Movement and Risk Predictor
 
+**Live demo:** https://nse-stock-risk-predictor.streamlit.app ([risk ranking page](https://nse-stock-risk-predictor.streamlit.app/Risk_ranking))
+
 Two questions about stocks, tested on data the models never saw:
 
 | Question | Accuracy | Simple rule | Guessing |
